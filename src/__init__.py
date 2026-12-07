@@ -1,1 +1,2 @@
-"""Algorithmic Expedition public development workbench."""
+"""Instructor-owned renderers that observe immutable snapshots."""
+
